@@ -13,6 +13,8 @@ const __dirname = path.dirname(__filename);
 // You can edit those:
 const versionCheck = false;
 const clientsideJS = true;
+const speed = 1;
+const loadAheadMs = 5000; // increase the value, if the replay freezes before reaching the end
 
 const wss = new WebSocketServer({ port: 8081 });
 
@@ -48,6 +50,15 @@ const ConnectionState = {
 	WAITING_MAP: 1,
 	MAIN: 2,
 	DISCONNECTED: 3
+}
+
+const remap = {};
+try {
+	const filepath = path.join(__dirname, "mapsConfigRemap.json");
+	const remapSrc = JSON.parse(await fsp.readFile(filepath, "utf8"));
+	remapSrc.forEach(row => row.hashes.forEach(map => remap[map] = row.hashes.at(-1)));
+} catch(e) {
+	console.log("WARNING: Failed to load mapConfigRemap.json", e);
 }
 
 class RawParser {
@@ -228,6 +239,7 @@ class ReplayPreprocessor {
 					const mr = new MessageReader(msg.data.buffer);
 					const op = mr.getUint32();
 					mapHash = mr.getString();
+					mapHash = remap[mapHash] ?? mapHash;
 					continue;
 				}
 				//if (op == SendAction.CREATE_ARROW && (subOld === null ? 0 : Math.floor(msg.time - subOld)) < startOffset) continue;
@@ -268,7 +280,7 @@ class ReplayPreprocessor {
 
 			if (subOld === null) subOld = msg.time;
 
-			msg.time = (msg.time - subOld) * 1000;
+			msg.time = (msg.time - subOld) * 1000 / speed;
 			if (msg.time > duration) duration = msg.time;
 			msgs2.push(msg);
 		}
@@ -314,7 +326,7 @@ class SendScheduler {
 		const ws = this.ws;
 		const msgs = this.msgs;
 		const start = this.start;
-		const upUntil = Date.now() - start + 5000;
+		const upUntil = Date.now() - start + loadAheadMs / speed;
 		let total = 0;
 		while(this.index < msgs.length && msgs[this.index].time < upUntil) {
 			const msg = msgs[this.index];

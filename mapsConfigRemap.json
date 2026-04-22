@@ -1,0 +1,269 @@
+[
+	{
+		"assetName": "narrowCastles",
+		"hashes": [
+			"a5b544f1adbc85463dbbc10c25180e5fb705957c15089851eb82f23a449701b4",
+			"110f46f4d95a3ec6995eaceb89022aa3e05f65405bdd605495416cef45922ff0",
+			"4e9fb2cc4d045f942e346fed7dfbfb9a6330b9978c566b4dbc183da40174262f",
+			"fc5650887d31a5ae09c2c1979e302d4c2f917704198082e3072b10ea71e1c7c5"
+		]
+	},
+	{
+		"assetName": "narrowForts",
+		"hashes": [
+			"28eacdf08d0a207008c03390d8c5a8c39225b64b6c53f52960ebb00535e76a2b",
+			"c81a38bdb03b8afa8dbfb2613d13c293c484b7e5fd5b4b288d7a68853da8fe44",
+			"bce3f8947b85bbda6bad601922f39d1517719d776c04183f25657d04bd20b1e7"
+		]
+	},
+	{
+		"assetName": "narrowAlleys",
+		"hashes": [
+			"137112803c9b69f4d6ebe447dcbbf965f81a22e31766c75a515a6316d3e62d2a",
+			"83572739f7b872c11738b5ff1fd800c64fc938fef684ede3c5b4721181130b35",
+			"966f985a1d514a0e36a1618f28d1054377dd61b022d669216564c2cb88c0ff44"
+		]
+	},
+	{
+		"assetName": "narrowFields",
+		"hashes": [
+			"a2465f4e19f6fca20d843784ad8c20e257845f9460eb97018cb54b6177e46f3d",
+			"8acd4cc0bcfd218ff09805d1e9a6129cdaa98e522ca1ca4d10c06e39add5e7f3",
+			"68461b396af17778d70e236301695b488d478ba4a3ab0af6ddd6d970ba613102"
+		]
+	},
+	{
+		"assetName": "narrowRuins",
+		"hashes": [
+			"e29e5452acad83db241b1b7e85749a2e6e36b0fc771b9d6737b1181723e069e4",
+			"4a3ffe18a5ab1692f7be9d56eb8ccb08e9bc2b46913d5765f0addf7880e0ee00",
+			"6538175648378a85be32c729caeaf928924bc003a4ec9bc801ee78c0950d0421"
+		]
+	},
+	{
+		"assetName": "narrowArena",
+		"hashes": [
+			"102401fa54859f50b2134eeb78b7a43403a1c4c3aa74769dd339d604afa12205",
+			"0cd5b8ea91cf15db8196e438c7d0b997f5942901b49fd2299524290dbc9426f0",
+			"0905a564fc980fb40e5b4af7a83176a67619d7829815dc7f916cc847f55dafd8"
+		]
+	},
+	{
+		"assetName": "narrowTowers",
+		"hashes": [
+			"4f1d28b1d965cc96d89de557d22867d32d6e5c0a63a7b2b261cf0d25ea06698e",
+			"9474a2e00ccd62ee6fe156d6e8ce96e5acd037bc289a0f97dd9acdb3220da7aa",
+			"f222b1337b07e7f5998e12351958048f8eeb99274c969249f83d8d02ca9f5c6c"
+		]
+	},
+	{
+		"assetName": "narrowArch",
+		"hashes": [
+			"e1a72ec590b6baa4773b6c17dad373f1d49f0e13fb6f2632fc4491ba5bfcca39",
+			"4795918e6ff7312025246a5fd705a1ac953e34e86d93bdbf823a6be86188c6ba",
+			"a144f319926352af5a63fea13ca27cd9bd2150d8c30ab7919b8b264e5ec45606"
+		]
+	},
+	{
+		"assetName": "narrowHalls",
+		"hashes": [
+			"4355d2af7e5608fe07986f5044cd1bbf2e279f35a6964c9d4892125e5d98839a",
+			"44138fe8416809c9574097efd2a0195cd88fbf4ddc17f3938528b99a2bab8313",
+			"dcdf259cdcb1db8a26d43c39c6685dc35be5e73d743700a425547755f90c1154",
+			"108d253da9e99fc8bd5282746762a094aed3f5c57312e89364b7a864d65757be"
+		]
+	},
+	{
+		"assetName": "narrowTombs",
+		"hashes": [
+			"36e46377f1ef3360ed2d3ae95c695928505810129721fc8757ec793affc0f9ac",
+			"1e6b5858412ac90e3e0a441327ecb8422f51646e248d16f735bae4bd4bffbb25",
+			"e21f74be73ff5b51d103ee91d433f7faf5a0583534fde6ba3a4a7ff2e0d8e182",
+			"e6b31c37702c7e255580aae631d5cc9dd49598775845740e82fc148031080d43"
+		]
+	},
+	{
+		"assetName": "narrowHills",
+		"hashes": [
+			"a765ea2a11b55657232c200254556e77a95612c795f37d9eb6451869b7ed3f88",
+			"5bb6f3dba9299028f78f6ee7ab5e5afddaf22dee51abe252d79610daef4b547a",
+			"d7f4d2c47c8ed4816031980f0f82ad8bcb332a2fd0eac0f48ee71af8504961a3"
+		]
+	},
+	{
+		"assetName": "narrowJungle",
+		"hashes": [
+			"1e7a2b704c66398f69b8db238e590368adf74cc117013d63d8886c85456bceaf",
+			"84abdee6456be65ba99a74c0d4a7695172aa11392a8a8424cb5a4675f6f303ef",
+			"e7cdf08cb4bb018c01e9f2fa6328e8a91b15559c319033933768d04002de767a"
+		]
+	},
+	{
+		"assetName": "narrowWall",
+		"hashes": [
+			"2e561fc604ed069f50e26608da7a1466feff805967332386c4505fe9ef935947",
+			"ffd217469cfd9e0aca6caaa16e0fb8d11c7e35eb29c24a0c6779036bbbb380d0",
+			"0d3b1a8eed4e5856a59780ff694f7aec119a9fa3cddcad7c5d474ea96ef7784f"
+		]
+	},
+	{
+		"assetName": "narrowTemple",
+		"hashes": [
+			"649d5ef0755e09b84ece350db6e2d30f2ee07099eb44c6a71cedbe03cbfbc3ad",
+			"d85e29fc2233dffe1e569b2e5f67e5687e165b3fb4e2f88d49d57f364acf4174",
+			"583cab7378eb2008de98720fcc678d8f196366abae26acad5b937e2722b1ad89"
+		]
+	},
+	{
+		"assetName": "narrowGraveyard",
+		"hashes": [
+			"232a70b228c0fc531b99b2ff77ccfa837a36c1f889a7cf2b4f3f2cebc3b938d0",
+			"76c1546f13cc2bf4d73b5f8604947abcb449860f3cee2777b429bcd43ff9cf81",
+			"8ba4dad3d170c79feab451c0afb34c1ee1577a037e1484d200d3b5acb72f3287"
+		]
+	},
+	{
+		"assetName": "narrowDesert",
+		"hashes": [
+			"3bbbfa0118cd68ad1b46d2f493583344850ea7bf5702195737b381d1610d979b",
+			"685630f62ac979b193cc8d4b6f853b5e62aeced8de60073d5e0ece7cbe941765",
+			"4eab00c79e683030ed3b7cdaf7782c28c45e31f5d14afbcd6f46f776b0343e4e",
+			"55e8ac85218cb7ea628861735a754c7ad556f92a46e66c4ea64aa725a90c0ffb"
+		]
+	},
+	{
+		"assetName": "narrowGatehouse",
+		"hashes": [
+			"f2dc4d640868331f8c87c00bb7e406cce546fe74a2356a876a3566e56c1f5dce",
+			"34d03e3bfb35da131a95f153132b79e01cbc48517f95198892c02d1142a6e1e2",
+			"aa6cc7273083ecb7cdd668e3ffcb00ef96a75c0e1aaaaf43baa66ec532b84690"
+		]
+	},
+	{
+		"assetName": "narrowCastlesAlt",
+		"hashes": [
+			"9d272e3060ef55854a05334feeea2a6fbcc846bfd5d628518272f407f1ca1b71",
+			"addb1c6adf818d8772be6b34f2e26c09869f24dfe5adb657fd8b84bd2212d9f1",
+			"f80983e4601a14fd88efbd99a01d89ea846005d008d03e7d8fdbec62de1b58fa",
+			"c41fd6419fe9223c8674c80e67cd0bdc88564508bff87068b4f44d1fd6695481"
+		]
+	},
+	{
+		"assetName": "narrowFortsAlt",
+		"hashes": [
+			"9073bc75edd509a917c84a408ae8336f78557fbed583d76f56572076d0a3dd54",
+			"3285490028289ab3e70dcc08ad1eb90bc51917a57dbcd05d1ad9aef3e09c48a6",
+			"80110871b3ecf0c18189de6e6269c02280b3dfc58ecfa74de755ee9c881db06f"
+		]
+	},
+	{
+		"assetName": "narrowAlleysAlt",
+		"hashes": [
+			"51eb4c77ff498cde504d6a449687d4bc3e9e7fc53a06a76b4534f17a632737c7",
+			"4d01821e0a53af7cbcf36854b23296e083598a508cddcd87f4d872e10a3158ee",
+			"b9a50dc1dfb1e08b02b6bdf56f34be2ff706cfb1d8697fcfc9cc7517352a581a"
+		]
+	},
+	{
+		"assetName": "narrowFieldsAlt",
+		"hashes": [
+			"e539aa9c49839328cf7117c039bacb53642fce7aa685067b27cb7e2a412b0f90",
+			"0c07642c7062a60d3e0641e29a14a3b4f688ef7955e64474f67b72d5fa106a2a",
+			"25ec189e23bcd775108cf0dab336b6ffb84baaeeaebdaeea9b747083340e6152"
+		]
+	},
+	{
+		"assetName": "narrowRuinsAlt",
+		"hashes": [
+			"a79f73f695e204b2b747faeaa689bab22dcce92b6be50414c662cb4fca342691",
+			"8c7825588d9ba09a73540dd06610cd3992c6ebba9654004b7d6c6234264badb9",
+			"7c774278f79896d0e8f0c061cfe8dbc49088ee9e512032d38cb149681d726310"
+		]
+	},
+	{
+		"assetName": "narrowArenaAlt",
+		"hashes": [
+			"c2d88aa38e35d5a64e46c3ebeed836e37525cf66d00dbcc4a962108fd9436661",
+			"46b6f0cb4c0e23345911a4e103ef63ebae32d8362b1e177a338992471b288c04",
+			"da5fb59d9b2e46df6737ad210aefcd7b7c5814cf7fdcc042a2962f7f96242e56"
+		]
+	},
+	{
+		"assetName": "narrowTowersAlt",
+		"hashes": [
+			"7c9fd8539e709d55b2252f3b308982670779acce770e41c220a310d0f62268bf",
+			"3c62353a1a3bfb86542a7b091dcfe0dacff62b4677c96374428ba1876a0006a9",
+			"eb566f2e342d8c3033b5feb0f4e56614f668e81fcc162d2c3341e9688afc93e3"
+		]
+	},
+	{
+		"assetName": "narrowArchAlt",
+		"hashes": [
+			"aaf7283f1215780149e1522773ff5e6878a5dd2e6272077231bb74ad243a1269",
+			"9de215f9f1d5f5f4a7c38b4e3f0cd2d25c58260d62ebcbce6d70f764fec047f9",
+			"b0da76f0c8fb7d377d95f13a1fb9982d67fd467f2d5f6b763bafac38e1579ae2"
+		]
+	},
+	{
+		"assetName": "narrowSunken",
+		"hashes": [
+			"29fc24ba86d43e38c036638cc9ed475a5f13fee0ac0aeb57df61c8aa5bf63fae"
+		]
+	},
+	{
+		"assetName": "narrowHallsAlt",
+		"hashes": [
+			"1013c071c539f5354a21a52e015464ee7f739f4b818fd90e860904ece4a2d2b2",
+			"c77e814648d74a4de3d0b9d81d360d42805a44b061bd7eb718a5bb692e7a36f1",
+			"f1d700f61d7a34592a9db036e7afc7e541d4c25d23fdd41f646813c2f3d2dfd1",
+			"b54b783143b56f936b26d5729e819e4493f937bdfe0f9ac1244b42762adfa055"
+		]
+	},
+	{
+		"assetName": "narrowTombsAlt",
+		"hashes": [
+			"bf50d2728cd855b98c2ec0e534c918825f916b86b91af9e13c7ea62a8fa0d096",
+			"01ed73706b270f2a280e99a499670839e459024e49269b1b7a98a44c00f9bd03",
+			"9224f3eefbdc0ca0c8acef7d945acaf14d133ae85c236a660c4a2c719e7c961f",
+			"e9d1189e0106a348a4104bdb005ea549b5a6ad6c39dfb9a9d5696ec4129badca"
+		]
+	},
+	{
+		"assetName": "narrowHalloween",
+		"hashes": [
+			"cc35fd3b0686612e36e03eb3ec906df8267e3d037b4f77d32e924de472676854"
+		]
+	},
+	{
+		"assetName": "narrowSnowyStronghold",
+		"hashes": [
+			"867f548a45b7783d26daba583a7fd3135003f2deb1f17dc167d505b31b12cb14",
+			"47692b44a77f56dd6c1ece93ef5b873166eb23839b8fd517ce2ca4482cf741a8"
+		]
+	},
+	{
+		"assetName": "narrowMegaParkour",
+		"hashes": [
+			"1b3a63f62e93280054defd6d78410471d279fba21b15ee60c7ad9798f56923ff",
+			"a1f5e298031c47a1ab301449f464703f82bb00b794cc5883d9257dc841145651",
+			"4244b16725cb58276981aef6b907812167b7ed226c91e38c7f913fc9747e341c"
+		]
+	},
+	{
+		"assetName": "narrowHillsAlt",
+		"hashes": [
+			"1a7a9ef8102d130ee8f17bda15f96fcd5194888081661aa82c91fbc35a9f4eee"
+		]
+	},
+	{
+		"assetName": "narrowTribe",
+		"hashes": [
+			"9b40f2cc22418b9aa762fe4ffe56360d681f0d1b842ae3ef1febebec0b4e9efd",
+			"0309af5e99da7562d25d7aafbbc2f442fb3cde2aaf0833a9b132e856b16f02c7",
+			"1c085840dd9b61c810fc4e336e362ae2048d3998c6d13dbbb8434878367f6ca8",
+			"0936f8d28a3d9ddf7633016761e092a147df01ae949d9421a8eb1bbb432091b7",
+			"1539a15788e7c1cb35ff6a32444f5e45142c594c2b25e918a3093179545cfbed",
+			"ac62478ac40ad4fa60c516a1df431e7e88bfd89fe2944a248c6ab7684c824e16"
+		]
+	}
+]

@@ -5,10 +5,10 @@
 ██║░╚███║██║░░██║██║░░██║██║░░██║╚█████╔╝░░╚██╔╝░╚██╔╝░██╗╚█████╔╝██║░╚███║███████╗
 ╚═╝░░╚══╝╚═╝░░╚═╝╚═╝░░╚═╝╚═╝░░╚═╝░╚════╝░░░░╚═╝░░░╚═╝░░╚═╝░╚════╝░╚═╝░░╚══╝╚══════╝
 █▀█ █▀▀ █▀█ █░░ ▄▀█ █▄█   █▀▄▀█ █▀█ █▀▄
-█▀▄ ██▄ █▀▀ █▄▄ █▀█ ░█░   █░▀░█ █▄█ █▄▀ v1.7 by Xeltalliv
+█▀▄ ██▄ █▀▀ █▄▄ █▀█ ░█░   █░▀░█ █▄█ █▄▀ v1.8 by Xeltalliv
 
 Record everything that happens in Narrow One matches to view it later as a spectator.
-v1.7 released on 24th of January 2026. https://github.com/Xeltalliv/n1-replay-mod
+v1.8 released on 22nd of April 2026. https://github.com/Xeltalliv/n1-replay-mod
 
 === Theory behind how it works ===
 Creating replays requires constantly recording and later restoring the states of the game.
@@ -45,6 +45,7 @@ Turning off or rebooting computer without stopping anything is also usually fine
 "nnc" file extension stands for "Narrow.one Network Capture".
 All the files don't have to be directly in "data". Sub-directories within "data" are also supported.
 So if you feel like origanizing it into directories, you can. Renaming files is also fine.
+The word "listening" in "listening on <url>" refers to waiting for incoming connections.
 
 
 === Stopping recording ===
@@ -154,6 +155,19 @@ or supported by Pelican Party Studios (developers of Narrow One).
    tinker with by anyone, which is why there are no bundlers or build steps.
 
 
+=== Map backwards compatibility ===
+Every time the developers update any map, it's hash also changes. The game identifies maps
+primarily by their hashes, so each version of the same map is technically treated as a
+separate map. As such, when the map is updated, the old version is no longer available and
+all the replays using the old version of the map become unviewable. But since in most cases
+the changes are insignificant, substituting the old version of the map with a new one is going
+to look "good enough". This is implemented in the mod starting from the version v1.8. The list
+of which hashes for each map is defined within the file `mapsConfigRemap.json`.
+The mod remaps all the hashes from the list to the last one in the list.
+The file will be periodically updated in the github repository, requiring manual redownload,
+or you can also update it manually based on: https://narrow-one.com/config/mapsConfig.json
+
+
 === Changelog ===
 v1.0 Release
 v1.1 Added ability to start squad in matches that weren't squaded (to be able to run commands)
@@ -171,3 +185,6 @@ v1.4 Fixed held item being stuck with wrong weather
 v1.5 Replay recorder client no longer records guest account data
 v1.6 Public release under MIT license
 v1.7 Fixed gamemodes other than CTF not working
+v1.8 Added map hash remapping, allowing old replays to be viewed
+     Added an internal constant for controlling replay playback speed
+     Added an internal constant for controlling how far ahead messages get scheduled to be sent
