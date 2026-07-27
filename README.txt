@@ -5,10 +5,10 @@
 ██║░╚███║██║░░██║██║░░██║██║░░██║╚█████╔╝░░╚██╔╝░╚██╔╝░██╗╚█████╔╝██║░╚███║███████╗
 ╚═╝░░╚══╝╚═╝░░╚═╝╚═╝░░╚═╝╚═╝░░╚═╝░╚════╝░░░░╚═╝░░░╚═╝░░╚═╝░╚════╝░╚═╝░░╚══╝╚══════╝
 █▀█ █▀▀ █▀█ █░░ ▄▀█ █▄█   █▀▄▀█ █▀█ █▀▄
-█▀▄ ██▄ █▀▀ █▄▄ █▀█ ░█░   █░▀░█ █▄█ █▄▀ v1.8 by Xeltalliv
+█▀▄ ██▄ █▀▀ █▄▄ █▀█ ░█░   █░▀░█ █▄█ █▄▀ v1.9 by Xeltalliv
 
 Record everything that happens in Narrow One matches to view it later as a spectator.
-v1.8 released on 22nd of April 2026. https://github.com/Xeltalliv/n1-replay-mod
+v1.9 released on 27th of July 2026. https://github.com/Xeltalliv/n1-replay-mod
 
 === Theory behind how it works ===
 Creating replays requires constantly recording and later restoring the states of the game.
@@ -188,3 +188,4 @@ v1.7 Fixed gamemodes other than CTF not working
 v1.8 Added map hash remapping, allowing old replays to be viewed
      Added an internal constant for controlling replay playback speed
      Added an internal constant for controlling how far ahead messages get scheduled to be sent
+v1.9 Fixed viewing replays on Gatehouse map (mapsConfigRemap.json)
